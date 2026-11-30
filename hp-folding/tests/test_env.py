@@ -11,8 +11,11 @@ KNOWN_OPTIMA = {
     "HHHH": -1, "HPPH": -1, "HPHP": 0, "HHPPHH": -2, "HHHHHH": -2,
     "PHPPHPPHP": -2, "HPHPPHHPHH": -4, "HPHPPHHPHPPH": -5,
 }
-# Number of distinct folds (first bond fixed) = self-avoiding walks / 4 (OEIS A001411).
-FOLD_COUNTS = {2: 1, 3: 3, 4: 9, 5: 25, 6: 71, 7: 195, 8: 543, 9: 1479, 10: 4067}
+# Distinct folds up to rotation AND reflection. Self-avoiding walks / 4 (OEIS A001411) counts
+# folds up to rotation; every fold except the straight line has a mirror twin, so the count
+# with mirror symmetry broken is (walks / 4 + 1) / 2.
+SAW_OVER_4 = {2: 1, 3: 3, 4: 9, 5: 25, 6: 71, 7: 195, 8: 543, 9: 1479, 10: 4067}
+FOLD_COUNTS = {n: (c + 1) // 2 for n, c in SAW_OVER_4.items()}  # 1, 2, 5, 13, 36, ..., 2034
 
 
 def count_folds(n):
@@ -55,6 +58,27 @@ def test_step_cost():
     assert step_cost(s, "F") == 3
     p = apply_move(initial_state("HHHP"), "L")  # next residue (index 3) is P
     assert step_cost(p, "L") == 0  # P residues are free
+
+
+def test_mirror_symmetry_broken():
+    s = initial_state("HHHHH")
+    assert valid_moves(s) == ["L", "F"]  # no R before the first turn
+    s = apply_move(s, "F")
+    assert valid_moves(s) == ["L", "F"]  # still on y = 0
+    s = apply_move(s, "L")
+    assert valid_moves(s) == ["L", "F", "R"]  # after the first turn, R is allowed
+    # Hand-built folds may still start with R; it's just the mirror of starting with L.
+    seq = "HPPHPPH"
+    assert energy(seq, moves_to_coords(seq, "RRFLL")) == energy(seq, moves_to_coords(seq, "LLFRR"))
+
+
+def test_step_cost_rejects_complete_fold():
+    done = apply_move(initial_state("HHH"), "L")
+    try:
+        step_cost(done, "L")
+    except ValueError:
+        return
+    raise AssertionError("step_cost should raise on a complete fold")
 
 
 def test_dead_end_detection():

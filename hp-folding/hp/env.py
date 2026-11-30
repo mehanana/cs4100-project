@@ -3,7 +3,8 @@
 FROZEN INTERFACE (agreed 11/30). Both search and RL code should only use these:
 
     initial_state(seq)            -> State  (residue 0 at (0,0), residue 1 at (1,0))
-    valid_moves(state)            -> list of actions from ("L", "F", "R")
+    valid_moves(state)            -> list of actions from ("L", "F", "R"); R is excluded
+                                     until the first turn, so mirror images are not counted
     apply_move(state, action)     -> new State
     step_cost(state, action)      -> 3 - new H-H contacts if next residue is H, else 0
     new_contacts(state, pos)      -> contacts the next residue would form at pos
@@ -14,7 +15,12 @@ FROZEN INTERFACE (agreed 11/30). Both search and RL code should only use these:
     moves_to_coords(seq, moves)   -> coords, for building folds by hand
 
 Actions are relative to the current chain direction: L = turn left,
-F = straight, R = turn right. A State is hashable, so it can go in sets/dicts
+F = straight, R = turn right. Fixing residues 0 and 1 removes rotations; forbidding R
+before the first turn removes mirror images. apply_move / moves_to_coords still accept
+any non-colliding move, so hand-built folds may start with R.
+
+The search space is a tree: a State stores every coordinate, so two different move
+sequences never produce the same State. UCS/A* do not need an explored set. A State is hashable, so it can go in sets/dicts
 (explored sets for search, Q-tables for learning).
 """
 from __future__ import annotations
@@ -82,9 +88,16 @@ def target(state: State, action: str) -> Coord:
 
 
 def valid_moves(state: State) -> list[str]:
+    """Legal actions from state. Until the chain makes its first turn, R is forbidden:
+    every fold has a mirror twin (flip across the x-axis, swap L and R), and this keeps
+    exactly one of each pair. The chain starts heading east along y = 0, so "no turn yet"
+    means every placed residue still has y == 0."""
     if is_goal(state):
         return []
-    return [a for a in ACTIONS if target(state, a) not in state.occupied]
+    moves = [a for a in ACTIONS if target(state, a) not in state.occupied]
+    if all(y == 0 for _, y in state.coords):  # no turn yet: break mirror symmetry
+        moves = [a for a in moves if a != "R"]
+    return moves
 
 
 def is_dead_end(state: State) -> bool:
@@ -115,6 +128,8 @@ def new_contacts(state: State, pos: Coord) -> int:
 
 def step_cost(state: State, action: str) -> int:
     """Nonnegative cost for UCS/A*. Total path cost = 3 * (#H after the first two) - contacts."""
+    if is_goal(state):
+        raise ValueError("Fold is already complete; there is no next residue to place")
     if state.seq[state.k] != "H":
         return 0
     return MAX_NEW_CONTACTS - new_contacts(state, target(state, action))
