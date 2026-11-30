@@ -1,0 +1,20 @@
+# Python virtual environment (each person makes their own; it's large and machine-specific)
+.venv/
+
+# Compiled Python files, created automatically when you run code
+__pycache__/
+*.pyc
+
+# pytest's cache folder
+.pytest_cache/
+
+# OS and editor clutter
+.DS_Store
+.ipynb_checkpoints/
+
+# Experiment outputs: ignore everything in these folders...
+results/*
+figures/*
+# ...except the placeholder file that keeps each folder in the repo
+!results/.gitkeep
+!figures/.gitkeep
