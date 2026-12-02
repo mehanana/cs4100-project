@@ -49,7 +49,7 @@ def td_target(Q, reward: float, next_state, gamma: float, dead_end_penalty: floa
         return reward + gamma * best_next
 
 
-def train_q(seq: str, seed=None, episodes: int = 3000, alpha: float = 0.5, gamma: float = 1.0,
+def train_q(seq: str, seed=None, episodes: int = 3000, alpha: float = 0.9, gamma: float = 1.0,
             eps_start: float = 1.0, eps_end: float = 0.05, dead_end_penalty: float = -10.0):
     """Run tabular Q-learning on one sequence.
 
@@ -106,10 +106,10 @@ def greedy_rollout(seq: str, Q):
     return state
 
 
-def tabular_q(seq: str, seed=None, episodes: int = 3000) -> Result:
+def tabular_q(seq: str, seed=None, episodes: int = 3000, **train_kwargs) -> Result:
     """Solver for hp.runner.run_experiments. Reports the best fold seen during training
     (always a complete fold) and records what the final greedy policy achieves."""
-    Q, hist = train_q(seq, seed=seed, episodes=episodes)
+    Q, hist = train_q(seq, seed=seed, episodes=episodes, **train_kwargs)
     coords = hist["best_coords"]
     if coords is None:
         raise RuntimeError("No complete fold found during training")
