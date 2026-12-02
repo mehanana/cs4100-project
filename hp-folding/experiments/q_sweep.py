@@ -27,7 +27,7 @@ VARY = {
     "episodes": [500, 5000] if QUICK else [5000, 50000],
 }
 SEEDS = [0, 1] if QUICK else [0, 1, 2]
-SEQS = [b for b in BENCHMARKS if b[0] in ("S1-20", "S1-20b")]
+SEQS = [b for b in BENCHMARKS if b[0] in ("S1-1", "S1-1b")]
 OUT = Path("results/q_sweep_quick.csv" if QUICK else "results/q_sweep.csv")
 
 configs = {"baseline": BASE}
