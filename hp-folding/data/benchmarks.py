@@ -1,0 +1,15 @@
+"""
+Standard 2D HP benchmark sequences (Unger and Moult, 1993) with their best-known energies.
+Each entry is (seq_id, sequence, best_known_energy), the format run_experiments takes.
+Energies for 20 to 50 are proven optimal. 60 and 64 are the best found so far.
+"""
+BENCHMARKS = [
+    ("S1-1", "HPHPPHHPHPPHPHHPPHPH", -9),
+    ("S1-2", "HHPPHPPHPPHPPHPPHPPHPPHH", -9),
+    ("S1-3", "PPHPPHHPPPPHHPPPPHHPPPPHH", -8),
+    ("S1-4", "PPPHHPPHHPPPPPHHHHHHHPPHHPPPPHHPPHPP", -14),
+    ("S1-5", "PPHPPHHPPHHPPPPPHHHHHHHHHHPPPPPPHHPPHHPPHPPHHHHH", -23),
+    ("S1-6", "HHPHPHPHPHHHHPHPPPHPPPHPPPPHPPPHPPPHPHHHHPHPHPHPHH", -21),
+    ("S1-7", "PPHHHPHHHHHHHHPPPHHHHHHHHHHPHPPPHHHHHHHHHHHHPPPPHHHHHHPHHPHP", -36),
+    ("S1-8", "HHHHHHHHHHHHPHPHPPHHPPHHPPHPPHHPPHHPPHPPHHPPHHPPHPHPHHHHHHHHHHHH", -42),
+]
