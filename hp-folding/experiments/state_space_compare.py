@@ -1,5 +1,6 @@
 """Compare state representations for tabular Q-learning: the same algorithm, only the
-Q-table key changes (full partial fold vs local windows around the chain end).
+Q-table key changes (full partial fold vs local windows around the chain end), plus linear approximate
+Q-learning with hand-designed features.
 
 Usage (from hp-folding):
     python experiments/state_space_compare.py           # ~5 min
@@ -13,7 +14,7 @@ from functools import partial
 from pathlib import Path
 
 from data.benchmarks import BENCHMARKS, SHORT
-from hp.rl import tabular_q, tabular_q_window
+from hp.rl import approx_q, tabular_q, tabular_q_window
 from hp.runner import run_experiments
 
 QUICK = "--quick" in sys.argv
@@ -29,6 +30,7 @@ CONFIGS = {
     "window r1+k":  partial(tabular_q_window, radius=1, include_index=True, alpha=0.1),
     "window r2":    partial(tabular_q_window, radius=2, alpha=0.1),
     "window r2+k":  partial(tabular_q_window, radius=2, include_index=True, alpha=0.1),
+    "linear":       partial(approx_q, alpha=0.01),  # table size column = number of weights
 }
 EPISODES = {10: 3000, 12: 3000, 20: 20000}
 if QUICK:
