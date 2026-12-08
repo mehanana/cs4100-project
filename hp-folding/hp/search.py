@@ -14,6 +14,24 @@ from .env import apply_move, energy, initial_state, is_goal, step_cost, valid_mo
 from .heuristics import h_parity, h_zero
 from .runner import Result
 
+def dfs(seq: str, seed: Optional[int] = None) -> Result:
+    """
+    Regular depth-first search: stop at the first complete fold found.
+    This is fast and uses very little memory, but it ignores energy,
+    so the fold it returns is usually not optimal.
+    """
+    stack = [initial_state(seq)]
+    expanded = 0
+    while stack:
+        state = stack.pop()
+        if is_goal(state):
+            return Result(state.coords, energy(seq, state.coords), nodes_expanded=expanded)
+        expanded += 1
+        # a trapped fold has no moves, so it just gets dropped
+        for action in valid_moves(state):  
+            stack.append(apply_move(state, action))
+    raise RuntimeError(f"No complete fold exists for {seq!r}")
+
 def dfs_exhaustive(seq: str, seed: Optional[int] = None) -> Result:
     """Try every possible fold and keep the one with the lowest energy.
     The answer is always optimal, so we use it to check the other methods.
@@ -41,7 +59,8 @@ def dfs_exhaustive(seq: str, seed: Optional[int] = None) -> Result:
                   extra={"complete_folds": complete})
 
 def ucs(seq: str, seed: Optional[int] = None) -> Result:
-    """Uniform-cost search: always grow the partial fold with the lowest cost so far.
+    """
+    Uniform-cost search: always grow the partial fold with the lowest cost so far.
     Cost is 3 minus the new contacts for each H placed, and 0 for each P.
     The first complete fold we take off the queue has the lowest cost,
     which means it has the most contacts, so it is optimal.
@@ -107,14 +126,13 @@ if __name__ == "__main__":
 
     Path("figures").mkdir(exist_ok=True)
     seq = "HPHPPHHPHH"  # best possible energy is -4
-    methods = {"DFS": dfs_exhaustive, "UCS": ucs, "A*": astar, "Greedy": greedy}
+    methods = {"Exhaustive DFS": dfs_exhaustive, "DFS": dfs, "UCS": ucs, "A*": astar, "Greedy": greedy}
     folds = {}
     for name, solver in methods.items():
         res = solver(seq, None)
         folds[name] = res.coords
-        file_name = name.lower().replace("*", "star")
+        file_name = name.lower().replace("*", "star").replace(" ", "_")
         plot_fold(seq, res.coords, save_path=f"figures/day3_{file_name}.png")
         print(f"{name}: E = {res.energy}, nodes expanded = {res.nodes_expanded}")
-    plot_folds(seq, folds, save_path="figures/day3_comparison.png", cols=2)
-    print("Saved figures/day3_dfs.png, figures/day3_ucs.png, figures/day3_astar.png,")
-    print("figures/day3_greedy.png, figures/day3_comparison.png")
+    plot_folds(seq, folds, save_path="figures/day3_comparison.png", cols=3)
+    print("Saved one fold plot per method and figures/day3_comparison.png")

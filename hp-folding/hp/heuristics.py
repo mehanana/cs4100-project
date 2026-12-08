@@ -13,7 +13,7 @@ def h_zero(state: State) -> int:
 
 @lru_cache(maxsize=None)
 def _parity_bounds(seq: str) -> tuple[int, ...]:
-    """For each position k, the lowest possible cost of placing residues k to the end.
+    """For each position k, the lowest possible cost of placing residues (amino acid) k to the end.
     Each H costs 3 minus the contacts it makes when placed. We count the most
     contacts it could possibly make, which is the smaller of two limits.
     1. Room on the grid. A new residue has 4 neighbours and one is taken by the
