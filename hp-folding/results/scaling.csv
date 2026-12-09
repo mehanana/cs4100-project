@@ -1,0 +1,145 @@
+timestamp,method,seq_id,sequence,length,h_fraction,seed,energy,best_known,gap,nodes_expanded,episodes,runtime_s,peak_mem_mb,status,notes
+2026-12-08T18:04:13,Q full,rand10-0,HHHPPPPHHP,10,0.5,0,-2,,,,20000,4.164,,ok,greedy_energy=-2;q_entries=3186
+2026-12-08T18:04:17,Q full,rand10-0,HHHPPPPHHP,10,0.5,1,-2,,,,20000,3.336,,ok,greedy_energy=-2;q_entries=3180
+2026-12-08T18:04:20,Q window r2+k,rand10-0,HHHPPPPHHP,10,0.5,0,-2,,,,20000,10.509,,ok,greedy_energy=-2;q_entries=1106;radius=2;include_index=True
+2026-12-08T18:04:31,Q window r2+k,rand10-0,HHHPPPPHHP,10,0.5,1,-2,,,,20000,10.204,,ok,greedy_energy=-2;q_entries=1106;radius=2;include_index=True
+2026-12-08T18:04:41,Q linear,rand10-0,HHHPPPPHHP,10,0.5,0,-2,,,,20000,9.47,,ok,greedy_energy=-2;q_entries=6;weights=bias:0.851|contacts:3.959|room:-0.112|trap:-3.370|H_room:0.044|P_wastes_spot:-0.107
+2026-12-08T18:04:50,Q linear,rand10-0,HHHPPPPHHP,10,0.5,1,-2,,,,20000,9.393,,ok,greedy_energy=-2;q_entries=6;weights=bias:0.756|contacts:4.161|room:-0.010|trap:-3.171|H_room:0.017|P_wastes_spot:0.055
+2026-12-08T18:05:00,random,rand10-0,HHHPPPPHHP,10,0.5,0,0,,,,1,0.135,,ok,
+2026-12-08T18:05:00,random,rand10-0,HHHPPPPHHP,10,0.5,1,0,,,,1,0.133,,ok,
+2026-12-08T18:05:00,Q full,rand10-1,HPHPHPHHPP,10,0.5,0,-2,,,,20000,3.425,,ok,greedy_energy=-2;q_entries=3180
+2026-12-08T18:05:03,Q full,rand10-1,HPHPHPHHPP,10,0.5,1,-2,,,,20000,3.391,,ok,greedy_energy=-2;q_entries=3194
+2026-12-08T18:05:07,Q window r2+k,rand10-1,HPHPHPHHPP,10,0.5,0,-2,,,,20000,10.283,,ok,greedy_energy=-2;q_entries=917;radius=2;include_index=True
+2026-12-08T18:05:17,Q window r2+k,rand10-1,HPHPHPHHPP,10,0.5,1,-2,,,,20000,10.423,,ok,greedy_energy=-2;q_entries=915;radius=2;include_index=True
+2026-12-08T18:05:27,Q linear,rand10-1,HPHPHPHHPP,10,0.5,0,-2,,,,20000,9.91,,ok,greedy_energy=-1;q_entries=6;weights=bias:0.265|contacts:2.779|room:0.159|trap:-4.886|H_room:0.218|P_wastes_spot:-0.337
+2026-12-08T18:05:37,Q linear,rand10-1,HPHPHPHHPP,10,0.5,1,-2,,,,20000,9.777,,ok,greedy_energy=-1;q_entries=6;weights=bias:0.635|contacts:2.598|room:-0.352|trap:-3.437|H_room:0.134|P_wastes_spot:-0.661
+2026-12-08T18:05:47,random,rand10-1,HPHPHPHHPP,10,0.5,0,0,,,,1,0.133,,ok,
+2026-12-08T18:05:47,random,rand10-1,HPHPHPHHPP,10,0.5,1,0,,,,1,0.13,,ok,
+2026-12-08T18:05:47,Q full,rand10-2,HHPHHPPHPP,10,0.5,0,-3,,,,20000,3.267,,ok,greedy_energy=-3;q_entries=3179
+2026-12-08T18:05:51,Q full,rand10-2,HHPHHPPHPP,10,0.5,1,-3,,,,20000,3.318,,ok,greedy_energy=-3;q_entries=3163
+2026-12-08T18:05:54,Q window r2+k,rand10-2,HHPHHPPHPP,10,0.5,0,-3,,,,20000,10.293,,ok,greedy_energy=-3;q_entries=1154;radius=2;include_index=True
+2026-12-08T18:06:04,Q window r2+k,rand10-2,HHPHHPPHPP,10,0.5,1,-3,,,,20000,10.394,,ok,greedy_energy=-3;q_entries=1153;radius=2;include_index=True
+2026-12-08T18:06:15,Q linear,rand10-2,HHPHHPPHPP,10,0.5,0,-3,,,,20000,9.819,,ok,greedy_energy=-3;q_entries=6;weights=bias:0.175|contacts:4.166|room:1.237|trap:-3.172|H_room:0.195|P_wastes_spot:0.153
+2026-12-08T18:06:25,Q linear,rand10-2,HHPHHPPHPP,10,0.5,1,-3,,,,20000,9.623,,ok,greedy_energy=-3;q_entries=6;weights=bias:0.240|contacts:4.208|room:1.294|trap:-3.415|H_room:0.220|P_wastes_spot:0.102
+2026-12-08T18:06:34,random,rand10-2,HHPHHPPHPP,10,0.5,0,0,,,,1,0.152,,ok,
+2026-12-08T18:06:34,random,rand10-2,HHPHHPPHPP,10,0.5,1,0,,,,1,0.133,,ok,
+2026-12-08T18:06:34,Q full,rand15-0,HHHPHPPHHHPPPPH,15,0.533,0,-5,,,,20000,7.908,,ok,greedy_energy=-5;q_entries=74225
+2026-12-08T18:06:42,Q full,rand15-0,HHHPHPPHHHPPPPH,15,0.533,1,-5,,,,20000,7.997,,ok,greedy_energy=-5;q_entries=74975
+2026-12-08T18:06:50,Q window r2+k,rand15-0,HHHPHPPHHHPPPPH,15,0.533,0,-5,,,,20000,19.223,,ok,greedy_energy=-5;q_entries=11001;radius=2;include_index=True
+2026-12-08T18:07:10,Q window r2+k,rand15-0,HHHPHPPHHHPPPPH,15,0.533,1,-5,,,,20000,19.232,,ok,greedy_energy=-5;q_entries=10935;radius=2;include_index=True
+2026-12-08T18:07:29,Q linear,rand15-0,HHHPHPPHHHPPPPH,15,0.533,0,-5,,,,20000,18.344,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.729|contacts:4.710|room:1.736|trap:-11.114|H_room:-0.555|P_wastes_spot:1.099
+2026-12-08T18:07:47,Q linear,rand15-0,HHHPHPPHHHPPPPH,15,0.533,1,-5,,,,20000,18.52,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.511|contacts:4.808|room:1.765|trap:-10.969|H_room:-0.502|P_wastes_spot:1.179
+2026-12-08T18:08:06,random,rand15-0,HHHPHPPHHHPPPPH,15,0.533,0,0,,,,1,0.132,,ok,
+2026-12-08T18:08:06,random,rand15-0,HHHPHPPHHHPPPPH,15,0.533,1,0,,,,1,0.134,,ok,
+2026-12-08T18:08:06,Q full,rand15-1,HHHPHPPPPHHPPHH,15,0.533,0,-5,,,,20000,8.192,,ok,greedy_energy=-5;q_entries=73750
+2026-12-08T18:08:14,Q full,rand15-1,HHHPHPPPPHHPPHH,15,0.533,1,-5,,,,20000,6.465,,ok,greedy_energy=-5;q_entries=72874
+2026-12-08T18:08:21,Q window r2+k,rand15-1,HHHPHPPPPHHPPHH,15,0.533,0,-5,,,,20000,17.886,,ok,greedy_energy=-5;q_entries=11046;radius=2;include_index=True
+2026-12-08T18:08:39,Q window r2+k,rand15-1,HHHPHPPPPHHPPHH,15,0.533,1,-5,,,,20000,19.299,,ok,greedy_energy=-3;q_entries=11088;radius=2;include_index=True
+2026-12-08T18:08:58,Q linear,rand15-1,HHHPHPPPPHHPPHH,15,0.533,0,-5,,,,20000,18.879,,ok,greedy_energy=-4;q_entries=6;weights=bias:-0.137|contacts:4.168|room:1.865|trap:-10.730|H_room:-0.351|P_wastes_spot:1.126
+2026-12-08T18:09:17,Q linear,rand15-1,HHHPHPPPPHHPPHH,15,0.533,1,-5,,,,20000,18.575,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.104|contacts:4.305|room:1.828|trap:-10.652|H_room:-0.382|P_wastes_spot:0.982
+2026-12-08T18:09:35,random,rand15-1,HHHPHPPPPHHPPHH,15,0.533,0,0,,,,1,0.138,,ok,
+2026-12-08T18:09:36,random,rand15-1,HHHPHPPPPHHPPHH,15,0.533,1,-1,,,,1,0.141,,ok,
+2026-12-08T18:09:36,Q full,rand15-2,PHHPPPPPHHHHHPH,15,0.533,0,-4,,,,20000,8.055,,ok,greedy_energy=-4;q_entries=69719
+2026-12-08T18:09:44,Q full,rand15-2,PHHPPPPPHHHHHPH,15,0.533,1,-4,,,,20000,7.986,,ok,greedy_energy=-4;q_entries=67934
+2026-12-08T18:09:52,Q window r2+k,rand15-2,PHHPPPPPHHHHHPH,15,0.533,0,-4,,,,20000,19.149,,ok,greedy_energy=-3;q_entries=11352;radius=2;include_index=True
+2026-12-08T18:10:11,Q window r2+k,rand15-2,PHHPPPPPHHHHHPH,15,0.533,1,-4,,,,20000,19.208,,ok,greedy_energy=-2;q_entries=11723;radius=2;include_index=True
+2026-12-08T18:10:30,Q linear,rand15-2,PHHPPPPPHHHHHPH,15,0.533,0,-4,,,,20000,18.615,,ok,greedy_energy=-2;q_entries=6;weights=bias:1.032|contacts:1.745|room:0.643|trap:-10.723|H_room:-0.127|P_wastes_spot:0.427
+2026-12-08T18:10:49,Q linear,rand15-2,PHHPPPPPHHHHHPH,15,0.533,1,-4,,,,20000,15.719,,ok,greedy_energy=-2;q_entries=6;weights=bias:1.127|contacts:1.661|room:0.583|trap:-10.759|H_room:-0.136|P_wastes_spot:0.322
+2026-12-08T18:11:04,random,rand15-2,PHHPPPPPHHHHHPH,15,0.533,0,0,,,,1,0.136,,ok,
+2026-12-08T18:11:05,random,rand15-2,PHHPPPPPHHHHHPH,15,0.533,1,0,,,,1,0.136,,ok,
+2026-12-08T18:11:05,Q full,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,0,-6,,,,20000,10.16,,ok,greedy_energy=-5;q_entries=216891
+2026-12-08T18:11:15,Q full,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,1,-6,,,,20000,10.455,,ok,greedy_energy=-6;q_entries=200974
+2026-12-08T18:11:25,Q window r2+k,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,0,-6,,,,20000,23.36,,ok,greedy_energy=-4;q_entries=31948;radius=2;include_index=True
+2026-12-08T18:11:49,Q window r2+k,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,1,-5,,,,20000,20.118,,ok,greedy_energy=-4;q_entries=32780;radius=2;include_index=True
+2026-12-08T18:12:09,Q linear,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,0,-6,,,,20000,19.093,,ok,greedy_energy=-2;q_entries=6;weights=bias:2.410|contacts:1.320|room:0.140|trap:-12.013|H_room:-0.187|P_wastes_spot:0.195
+2026-12-08T18:12:28,Q linear,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,1,-6,,,,20000,19.741,,ok,greedy_energy=-2;q_entries=6;weights=bias:2.374|contacts:1.381|room:0.150|trap:-12.010|H_room:-0.207|P_wastes_spot:0.192
+2026-12-08T18:12:48,random,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,0,0,,,,1,0.132,,ok,
+2026-12-08T18:12:48,random,rand20-0,PPPPPHHPPPHHPHHHHHPH,20,0.5,1,-1,,,,1,0.125,,ok,
+2026-12-08T18:12:48,Q full,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,0,-8,,,,20000,9.238,,ok,greedy_energy=-7;q_entries=218836
+2026-12-08T18:12:57,Q full,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,1,-8,,,,20000,9.787,,ok,greedy_energy=-8;q_entries=214379
+2026-12-08T18:13:07,Q window r2+k,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,0,-7,,,,20000,19.681,,ok,greedy_energy=-5;q_entries=31206;radius=2;include_index=True
+2026-12-08T18:13:27,Q window r2+k,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,1,-8,,,,20000,20.116,,ok,greedy_energy=-6;q_entries=31645;radius=2;include_index=True
+2026-12-08T18:13:47,Q linear,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,0,-8,,,,20000,22.129,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.957|contacts:3.505|room:1.519|trap:-11.549|H_room:-0.250|P_wastes_spot:0.950
+2026-12-08T18:14:09,Q linear,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,1,-8,,,,20000,23.098,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.814|contacts:3.745|room:1.447|trap:-11.489|H_room:-0.257|P_wastes_spot:0.816
+2026-12-08T18:14:32,random,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,0,-1,,,,1,0.139,,ok,
+2026-12-08T18:14:32,random,rand20-1,HHPPHHHPPPPHPHPPHPHH,20,0.5,1,0,,,,1,0.119,,ok,
+2026-12-08T18:14:32,Q full,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,0,-7,,,,20000,10.152,,ok,greedy_energy=-7;q_entries=219264
+2026-12-08T18:14:42,Q full,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,1,-7,,,,20000,10.715,,ok,greedy_energy=-6;q_entries=221146
+2026-12-08T18:14:53,Q window r2+k,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,0,-7,,,,20000,21.903,,ok,greedy_energy=-7;q_entries=33849;radius=2;include_index=True
+2026-12-08T18:15:15,Q window r2+k,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,1,-7,,,,20000,28.799,,ok,greedy_energy=-6;q_entries=34289;radius=2;include_index=True
+2026-12-08T18:15:44,Q linear,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,0,-6,,,,20000,26.789,,ok,greedy_energy=-2;q_entries=6;weights=bias:1.018|contacts:4.352|room:1.214|trap:-11.441|H_room:-0.228|P_wastes_spot:0.506
+2026-12-08T18:16:11,Q linear,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,1,-7,,,,20000,26.939,,ok,greedy_energy=-2;q_entries=6;weights=bias:0.983|contacts:4.174|room:1.000|trap:-11.496|H_room:-0.221|P_wastes_spot:0.492
+2026-12-08T18:16:38,random,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,0,-1,,,,1,0.146,,ok,
+2026-12-08T18:16:38,random,rand20-2,PPHPPPHHHHPPHHHPPPHH,20,0.5,1,0,,,,1,0.127,,ok,
+2026-12-08T18:16:38,Q full,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,0,-9,,,,20000,16.886,,ok,greedy_energy=-9;q_entries=377913
+2026-12-08T18:16:55,Q full,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,1,-9,,,,20000,16.921,,ok,greedy_energy=-9;q_entries=384335
+2026-12-08T18:17:12,Q window r2+k,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,0,-7,,,,20000,36.422,,ok,greedy_energy=-5;q_entries=51284;radius=2;include_index=True
+2026-12-08T18:17:48,Q window r2+k,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,1,-8,,,,20000,20.9,,ok,greedy_energy=-5;q_entries=51514;radius=2;include_index=True
+2026-12-08T18:18:09,Q linear,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,0,-9,,,,20000,18.953,,ok,greedy_energy=-1;q_entries=6;weights=bias:1.450|contacts:4.336|room:1.925|trap:-11.958|H_room:0.415|P_wastes_spot:-0.610
+2026-12-08T18:18:28,Q linear,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,1,-9,,,,20000,18.799,,ok,greedy_energy=-1;q_entries=6;weights=bias:1.746|contacts:4.330|room:1.805|trap:-12.072|H_room:0.435|P_wastes_spot:-0.333
+2026-12-08T18:18:47,random,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,0,-1,,,,1,0.141,,ok,
+2026-12-08T18:18:47,random,rand25-0,PPPPHPHPHHHHPHPPPPHHHPHHP,25,0.48,1,-1,,,,1,0.125,,ok,
+2026-12-08T18:18:47,Q full,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,0,-9,,,,20000,9.835,,ok,greedy_energy=-9;q_entries=393715
+2026-12-08T18:18:57,Q full,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,1,-9,,,,20000,9.825,,ok,greedy_energy=-9;q_entries=399915
+2026-12-08T18:19:07,Q window r2+k,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,0,-9,,,,20000,19.629,,ok,greedy_energy=-8;q_entries=56523;radius=2;include_index=True
+2026-12-08T18:19:26,Q window r2+k,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,1,-8,,,,20000,20.112,,ok,greedy_energy=-8;q_entries=56212;radius=2;include_index=True
+2026-12-08T18:19:47,Q linear,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,0,-8,,,,20000,18.888,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.775|contacts:4.819|room:2.108|trap:-11.578|H_room:-0.227|P_wastes_spot:0.766
+2026-12-08T18:20:05,Q linear,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,1,-8,,,,20000,32.375,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.826|contacts:4.741|room:2.257|trap:-11.613|H_room:-0.249|P_wastes_spot:0.619
+2026-12-08T18:20:38,random,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,0,-1,,,,1,0.142,,ok,
+2026-12-08T18:20:38,random,rand25-1,HPPHPHHHPPPHHPPHPHPHHPPPH,25,0.48,1,0,,,,1,0.129,,ok,
+2026-12-08T18:20:38,Q full,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,0,-9,,,,20000,16.794,,ok,greedy_energy=-8;q_entries=388197
+2026-12-08T18:20:55,Q full,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,1,-9,,,,20000,16.949,,ok,greedy_energy=-9;q_entries=382106
+2026-12-08T18:21:12,Q window r2+k,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,0,-8,,,,20000,37.108,,ok,greedy_energy=-7;q_entries=50167;radius=2;include_index=True
+2026-12-08T18:21:49,Q window r2+k,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,1,-8,,,,20000,33.649,,ok,greedy_energy=-7;q_entries=49916;radius=2;include_index=True
+2026-12-08T18:22:23,Q linear,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,0,-9,,,,20000,19.889,,ok,greedy_energy=-3;q_entries=6;weights=bias:3.111|contacts:1.584|room:0.559|trap:-12.739|H_room:-0.023|P_wastes_spot:-0.225
+2026-12-08T18:22:43,Q linear,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,1,-9,,,,20000,19.649,,ok,greedy_energy=-3;q_entries=6;weights=bias:2.951|contacts:1.835|room:0.549|trap:-12.702|H_room:-0.111|P_wastes_spot:-0.541
+2026-12-08T18:23:02,random,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,0,0,,,,1,0.14,,ok,
+2026-12-08T18:23:02,random,rand25-2,PPHPHPHHHHHHPPPHPPPHPHPPH,25,0.48,1,0,,,,1,0.139,,ok,
+2026-12-08T18:23:02,Q full,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,0,-9,,,,20000,12.413,,ok,greedy_energy=-9;q_entries=571925
+2026-12-08T18:23:15,Q full,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,1,-10,,,,20000,13.065,,ok,greedy_energy=-10;q_entries=565129
+2026-12-08T18:23:28,Q window r2+k,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,0,-8,,,,20000,24.015,,ok,greedy_energy=-6;q_entries=78676;radius=2;include_index=True
+2026-12-08T18:23:52,Q window r2+k,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,1,-9,,,,20000,23.848,,ok,greedy_energy=-5;q_entries=78405;radius=2;include_index=True
+2026-12-08T18:24:16,Q linear,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,0,-9,,,,20000,22.905,,ok,greedy_energy=trapped;q_entries=6;weights=bias:2.371|contacts:4.374|room:1.126|trap:-12.414|H_room:0.402|P_wastes_spot:-0.196
+2026-12-08T18:24:39,Q linear,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,1,-9,,,,20000,22.801,,ok,greedy_energy=trapped;q_entries=6;weights=bias:2.380|contacts:4.393|room:1.224|trap:-12.411|H_room:0.432|P_wastes_spot:-0.760
+2026-12-08T18:25:02,random,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,0,0,,,,1,0.135,,ok,
+2026-12-08T18:25:02,random,rand30-0,PPHHHPHHHHHPPPPHHPPPHHPHPHHPPP,30,0.5,1,0,,,,1,0.123,,ok,
+2026-12-08T18:25:02,Q full,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,0,-10,,,,20000,11.948,,ok,greedy_energy=-9;q_entries=560859
+2026-12-08T18:25:14,Q full,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,1,-9,,,,20000,11.922,,ok,greedy_energy=-9;q_entries=558841
+2026-12-08T18:25:26,Q window r2+k,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,0,-9,,,,20000,23.747,,ok,greedy_energy=-8;q_entries=84782;radius=2;include_index=True
+2026-12-08T18:25:50,Q window r2+k,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,1,-9,,,,20000,23.822,,ok,greedy_energy=-8;q_entries=85397;radius=2;include_index=True
+2026-12-08T18:26:13,Q linear,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,0,-9,,,,20000,22.465,,ok,greedy_energy=-6;q_entries=6;weights=bias:2.367|contacts:4.183|room:1.342|trap:-12.878|H_room:0.356|P_wastes_spot:-1.411
+2026-12-08T18:26:36,Q linear,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,1,-9,,,,20000,22.75,,ok,greedy_energy=-6;q_entries=6;weights=bias:3.178|contacts:4.455|room:1.320|trap:-12.988|H_room:0.403|P_wastes_spot:-1.239
+2026-12-08T18:26:59,random,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,0,-1,,,,1,0.124,,ok,
+2026-12-08T18:26:59,random,rand30-1,PHHPHPPPPHPPHPPHHPHPHHHHHHHPPP,30,0.5,1,0,,,,1,0.13,,ok,
+2026-12-08T18:26:59,Q full,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,0,-10,,,,20000,11.835,,ok,greedy_energy=-10;q_entries=585011
+2026-12-08T18:27:11,Q full,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,1,-11,,,,20000,11.939,,ok,greedy_energy=-11;q_entries=603348
+2026-12-08T18:27:23,Q window r2+k,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,0,-9,,,,20000,23.939,,ok,greedy_energy=-7;q_entries=77748;radius=2;include_index=True
+2026-12-08T18:27:47,Q window r2+k,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,1,-10,,,,20000,23.886,,ok,greedy_energy=-8;q_entries=78354;radius=2;include_index=True
+2026-12-08T18:28:10,Q linear,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,0,-11,,,,20000,22.794,,ok,greedy_energy=-7;q_entries=6;weights=bias:2.514|contacts:2.628|room:1.388|trap:-12.212|H_room:-0.133|P_wastes_spot:0.441
+2026-12-08T18:28:33,Q linear,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,1,-12,,,,20000,22.413,,ok,greedy_energy=-6;q_entries=6;weights=bias:2.165|contacts:2.477|room:1.383|trap:-12.338|H_room:-0.129|P_wastes_spot:0.408
+2026-12-08T18:28:56,random,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,0,0,,,,1,0.131,,ok,
+2026-12-08T18:28:56,random,rand30-2,HHPPHPHPPPHHPPHPPPHPPHPHHHHHPH,30,0.5,1,-2,,,,1,0.122,,ok,
+2026-12-08T18:28:56,Q full,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,0,-11,,,,20000,14.629,,ok,greedy_energy=-10;q_entries=777826
+2026-12-08T18:29:11,Q full,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,1,-11,,,,20000,14.743,,ok,greedy_energy=-10;q_entries=775285
+2026-12-08T18:29:25,Q window r2+k,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,0,-10,,,,20000,28.98,,ok,greedy_energy=-10;q_entries=108431;radius=2;include_index=True
+2026-12-08T18:29:54,Q window r2+k,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,1,-10,,,,20000,28.609,,ok,greedy_energy=-8;q_entries=109147;radius=2;include_index=True
+2026-12-08T18:30:23,Q linear,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,0,-11,,,,20000,27.228,,ok,greedy_energy=-4;q_entries=6;weights=bias:0.848|contacts:5.337|room:2.942|trap:-11.595|H_room:0.141|P_wastes_spot:-0.231
+2026-12-08T18:30:50,Q linear,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,1,-11,,,,20000,27.175,,ok,greedy_energy=-3;q_entries=6;weights=bias:0.830|contacts:5.370|room:3.142|trap:-11.468|H_room:0.195|P_wastes_spot:0.383
+2026-12-08T18:31:17,random,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,0,-1,,,,1,0.138,,ok,
+2026-12-08T18:31:17,random,rand36-0,PPPHPPHHPPHHPPPHPHHHPHPHHHPHPHPPHHHP,36,0.5,1,-1,,,,1,0.134,,ok,
+2026-12-08T18:31:18,Q full,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,0,-13,,,,20000,14.513,,ok,greedy_energy=-13;q_entries=799517
+2026-12-08T18:31:32,Q full,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,1,-12,,,,20000,14.198,,ok,greedy_energy=-12;q_entries=815353
+2026-12-08T18:31:46,Q window r2+k,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,0,-11,,,,20000,29.999,,ok,greedy_energy=-6;q_entries=110297;radius=2;include_index=True
+2026-12-08T18:32:16,Q window r2+k,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,1,-10,,,,20000,55.661,,ok,greedy_energy=-7;q_entries=108286;radius=2;include_index=True
+2026-12-08T18:33:12,Q linear,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,0,-11,,,,20000,52.168,,ok,greedy_energy=trapped;q_entries=6;weights=bias:1.951|contacts:3.466|room:2.932|trap:-12.059|H_room:-0.073|P_wastes_spot:0.727
+2026-12-08T18:34:04,Q linear,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,1,-12,,,,20000,52.114,,ok,greedy_energy=trapped;q_entries=6;weights=bias:1.784|contacts:3.796|room:3.193|trap:-11.824|H_room:-0.025|P_wastes_spot:0.740
+2026-12-08T18:34:56,random,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,0,-1,,,,1,0.147,,ok,
+2026-12-08T18:34:56,random,rand36-1,HPPPPHHPHPPHPPPHPHPPPHHHPPHPHHHHHHPH,36,0.5,1,-2,,,,1,0.13,,ok,
+2026-12-08T18:34:57,Q full,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,0,-13,,,,20000,26.473,,ok,greedy_energy=-13;q_entries=803020
+2026-12-08T18:35:23,Q full,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,1,-12,,,,20000,26.515,,ok,greedy_energy=-11;q_entries=775302
+2026-12-08T18:35:50,Q window r2+k,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,0,-11,,,,20000,56.12,,ok,greedy_energy=-10;q_entries=114498;radius=2;include_index=True
+2026-12-08T18:36:46,Q window r2+k,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,1,-10,,,,20000,57.514,,ok,greedy_energy=-7;q_entries=117574;radius=2;include_index=True
+2026-12-08T18:37:43,Q linear,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,0,-12,,,,20000,48.69,,ok,greedy_energy=-6;q_entries=6;weights=bias:1.972|contacts:5.424|room:2.564|trap:-12.634|H_room:-0.381|P_wastes_spot:0.920
+2026-12-08T18:38:32,Q linear,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,1,-11,,,,20000,28.017,,ok,greedy_energy=-6;q_entries=6;weights=bias:2.311|contacts:5.537|room:2.685|trap:-12.702|H_room:-0.342|P_wastes_spot:0.745
+2026-12-08T18:39:00,random,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,0,-1,,,,1,0.14,,ok,
+2026-12-08T18:39:00,random,rand36-2,PPHHHHPPPPHHPPPHPPHPHHHHPPHPPHPHPHHH,36,0.5,1,-1,,,,1,0.126,,ok,
